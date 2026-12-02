@@ -24,7 +24,7 @@ Com o intuito de desenvolver programação em 🐍 Python.
 	- [X] While
 - [ ] Variáveis Compostas
 	- [X] Listas
-	- [ ] Tuplas
+	- [X] Tuplas
 	- [ ] Dicionários
 
 ---
